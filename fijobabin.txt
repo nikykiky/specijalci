@@ -1,1 +1,6 @@
+<<<<<<< HEAD
+baobbain
+fijo
+=======
 asssaassaasasasasasasasasassasasassasasaasassasassssasasasaaaassssaassasasa
+>>>>>>> fb07ebafd9d56cd4e32add5c7f77c24e8760127b
